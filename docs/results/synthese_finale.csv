@@ -1,0 +1,4 @@
+Tâche,Prétraitement retenu,Meilleur modèle (CV),F1 macro CV,Écart-type CV,Meilleur modèle (test),F1 macro test,Accuracy test
+Tâche 1 — SCI vs NON-SCI,"1-grammes, sans stop words",SVM,0.7591,0.0277,SVM,0.8288,0.8475
+Tâche 2 — CLAIM/REF vs CONTEXT,"1-grammes, sans stop words",Arbre de décision,0.7235,0.0695,Naive Bayes,0.7520,0.7733
+Tâche 3 — CLAIM vs REF vs CONTEXT,"1-grammes, stop words EN retirés",SVM,0.5957,0.0734,SVM,0.6230,0.7867

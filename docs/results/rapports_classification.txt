@@ -1,0 +1,178 @@
+Rapports de classification détaillés — jeu de test
+============================================================
+
+Tâche 1 — SCI vs NON-SCI — configuration : 1-grammes, sans stop words
+
+--- Naive Bayes ---
+              precision    recall  f1-score   support
+
+     NON-SCI      0.845     0.889     0.866       153
+         SCI      0.773     0.699     0.734        83
+
+    accuracy                          0.822       236
+   macro avg      0.809     0.794     0.800       236
+weighted avg      0.820     0.822     0.820       236
+
+
+--- Arbre de décision ---
+              precision    recall  f1-score   support
+
+     NON-SCI      0.753     0.856     0.801       153
+         SCI      0.645     0.482     0.552        83
+
+    accuracy                          0.725       236
+   macro avg      0.699     0.669     0.676       236
+weighted avg      0.715     0.725     0.713       236
+
+
+--- Random Forest ---
+              precision    recall  f1-score   support
+
+     NON-SCI      0.798     0.980     0.880       153
+         SCI      0.938     0.542     0.687        83
+
+    accuracy                          0.826       236
+   macro avg      0.868     0.761     0.783       236
+weighted avg      0.847     0.826     0.812       236
+
+
+--- SVM ---
+              precision    recall  f1-score   support
+
+     NON-SCI      0.863     0.908     0.885       153
+         SCI      0.813     0.735     0.772        83
+
+    accuracy                          0.847       236
+   macro avg      0.838     0.822     0.829       236
+weighted avg      0.846     0.847     0.846       236
+
+
+--- KNN ---
+              precision    recall  f1-score   support
+
+     NON-SCI      0.785     0.765     0.775       153
+         SCI      0.586     0.614     0.600        83
+
+    accuracy                          0.712       236
+   macro avg      0.686     0.690     0.687       236
+weighted avg      0.715     0.712     0.713       236
+
+
+Tâche 2 — CLAIM/REF vs CONTEXT — configuration : 1-grammes, sans stop words
+
+--- Naive Bayes ---
+              precision    recall  f1-score   support
+
+   CLAIM/REF      0.643     0.720     0.679        25
+     CONTEXT      0.851     0.800     0.825        50
+
+    accuracy                          0.773        75
+   macro avg      0.747     0.760     0.752        75
+weighted avg      0.782     0.773     0.776        75
+
+
+--- Arbre de décision ---
+              precision    recall  f1-score   support
+
+   CLAIM/REF      0.526     0.400     0.455        25
+     CONTEXT      0.732     0.820     0.774        50
+
+    accuracy                          0.680        75
+   macro avg      0.629     0.610     0.614        75
+weighted avg      0.664     0.680     0.667        75
+
+
+--- Random Forest ---
+              precision    recall  f1-score   support
+
+   CLAIM/REF      0.818     0.360     0.500        25
+     CONTEXT      0.750     0.960     0.842        50
+
+    accuracy                          0.760        75
+   macro avg      0.784     0.660     0.671        75
+weighted avg      0.773     0.760     0.728        75
+
+
+--- SVM ---
+              precision    recall  f1-score   support
+
+   CLAIM/REF      0.647     0.440     0.524        25
+     CONTEXT      0.759     0.880     0.815        50
+
+    accuracy                          0.733        75
+   macro avg      0.703     0.660     0.669        75
+weighted avg      0.721     0.733     0.718        75
+
+
+--- KNN ---
+              precision    recall  f1-score   support
+
+   CLAIM/REF      0.562     0.720     0.632        25
+     CONTEXT      0.837     0.720     0.774        50
+
+    accuracy                          0.720        75
+   macro avg      0.700     0.720     0.703        75
+weighted avg      0.746     0.720     0.727        75
+
+
+Tâche 3 — CLAIM vs REF vs CONTEXT — configuration : 1-grammes, stop words EN retirés
+
+--- Naive Bayes ---
+              precision    recall  f1-score   support
+
+       CLAIM      0.943     0.635     0.759        52
+         REF      0.462     0.375     0.414        16
+     CONTEXT      0.259     1.000     0.412         7
+
+    accuracy                          0.613        75
+   macro avg      0.555     0.670     0.528        75
+weighted avg      0.776     0.613     0.653        75
+
+
+--- Arbre de décision ---
+              precision    recall  f1-score   support
+
+       CLAIM      0.800     0.769     0.784        52
+         REF      0.368     0.438     0.400        16
+     CONTEXT      0.333     0.286     0.308         7
+
+    accuracy                          0.653        75
+   macro avg      0.501     0.497     0.497        75
+weighted avg      0.664     0.653     0.658        75
+
+
+--- Random Forest ---
+              precision    recall  f1-score   support
+
+       CLAIM      0.796     0.750     0.772        52
+         REF      0.280     0.438     0.341        16
+     CONTEXT      0.000     0.000     0.000         7
+
+    accuracy                          0.613        75
+   macro avg      0.359     0.396     0.371        75
+weighted avg      0.612     0.613     0.608        75
+
+
+--- SVM ---
+              precision    recall  f1-score   support
+
+       CLAIM      0.875     0.942     0.907        52
+         REF      0.600     0.375     0.462        16
+     CONTEXT      0.444     0.571     0.500         7
+
+    accuracy                          0.787        75
+   macro avg      0.640     0.630     0.623        75
+weighted avg      0.776     0.787     0.774        75
+
+
+--- KNN ---
+              precision    recall  f1-score   support
+
+       CLAIM      0.952     0.385     0.548        52
+         REF      0.219     0.438     0.292        16
+     CONTEXT      0.136     0.429     0.207         7
+
+    accuracy                          0.400        75
+   macro avg      0.436     0.417     0.349        75
+weighted avg      0.720     0.400     0.461        75
+

@@ -1,0 +1,25 @@
+Tâche,Configuration,Config. courte,F1 macro moyen,F1 macro écart-type,Accuracy moyenne,Accuracy écart-type
+T1,"1-grammes, sans stop words","1-grammes
+sans SW",0.7591,0.0277,0.7864,0.0233
+T1,"1-grammes, stop words EN retirés","1-grammes
+SW retirés",0.7557,0.0276,0.7867,0.0227
+T1,"1+2-grammes, sans stop words","1+2-grammes
+sans SW",0.7547,0.0311,0.7826,0.0268
+T1,"1+2-grammes, stop words EN retirés","1+2-grammes
+SW retirés",0.7476,0.0262,0.7786,0.0231
+T2,"1-grammes, sans stop words","1-grammes
+sans SW",0.6453,0.0546,0.7387,0.0358
+T2,"1-grammes, stop words EN retirés","1-grammes
+SW retirés",0.6372,0.0617,0.7367,0.0371
+T2,"1+2-grammes, sans stop words","1+2-grammes
+sans SW",0.5801,0.0511,0.7133,0.0291
+T2,"1+2-grammes, stop words EN retirés","1+2-grammes
+SW retirés",0.5771,0.0707,0.7200,0.0392
+T3,"1-grammes, sans stop words","1-grammes
+sans SW",0.5710,0.1032,0.7660,0.0493
+T3,"1-grammes, stop words EN retirés","1-grammes
+SW retirés",0.5957,0.0734,0.7747,0.0366
+T3,"1+2-grammes, sans stop words","1+2-grammes
+sans SW",0.5310,0.1020,0.7513,0.0452
+T3,"1+2-grammes, stop words EN retirés","1+2-grammes
+SW retirés",0.5798,0.0761,0.7673,0.0376

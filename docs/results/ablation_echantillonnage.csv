@@ -1,0 +1,40 @@
+Tâche,Modèle,Stratégie,Accuracy,F1 macro
+T1,Naive Bayes,Sans rééchantillonnage,0.7373,0.6177
+T1,Naive Bayes,Upsampling,0.8220,0.8002
+T1,Arbre de décision,Sans rééchantillonnage,0.6949,0.6456
+T1,Arbre de décision,Upsampling,0.7246,0.6765
+T1,Arbre de décision,Poids de classes,0.7246,0.6936
+T1,Random Forest,Sans rééchantillonnage,0.7797,0.7185
+T1,Random Forest,Upsampling,0.8263,0.7834
+T1,Random Forest,Poids de classes,0.8305,0.7952
+T1,SVM,Sans rééchantillonnage,0.8559,0.8362
+T1,SVM,Upsampling,0.8475,0.8288
+T1,SVM,Poids de classes,0.8220,0.8059
+T1,KNN,Sans rééchantillonnage,0.7669,0.7196
+T1,KNN,Upsampling,0.7119,0.6874
+T2,Naive Bayes,Sans rééchantillonnage,0.6933,0.4806
+T2,Naive Bayes,Upsampling,0.7733,0.7520
+T2,Arbre de décision,Sans rééchantillonnage,0.6933,0.6514
+T2,Arbre de décision,Upsampling,0.6800,0.6141
+T2,Arbre de décision,Poids de classes,0.6800,0.6324
+T2,Random Forest,Sans rééchantillonnage,0.7333,0.6345
+T2,Random Forest,Upsampling,0.7600,0.6711
+T2,Random Forest,Poids de classes,0.7467,0.6460
+T2,SVM,Sans rééchantillonnage,0.7600,0.6711
+T2,SVM,Upsampling,0.7333,0.6693
+T2,SVM,Poids de classes,0.7600,0.7024
+T2,KNN,Sans rééchantillonnage,0.7333,0.6591
+T2,KNN,Upsampling,0.7200,0.7029
+T3,Naive Bayes,Sans rééchantillonnage,0.6933,0.2730
+T3,Naive Bayes,Upsampling,0.6133,0.5281
+T3,Arbre de décision,Sans rééchantillonnage,0.5867,0.3586
+T3,Arbre de décision,Upsampling,0.6533,0.4973
+T3,Arbre de décision,Poids de classes,0.5200,0.3558
+T3,Random Forest,Sans rééchantillonnage,0.6667,0.3610
+T3,Random Forest,Upsampling,0.6133,0.3712
+T3,Random Forest,Poids de classes,0.6533,0.3551
+T3,SVM,Sans rééchantillonnage,0.7600,0.5500
+T3,SVM,Upsampling,0.7867,0.6230
+T3,SVM,Poids de classes,0.7867,0.6313
+T3,KNN,Sans rééchantillonnage,0.7200,0.5244
+T3,KNN,Upsampling,0.4000,0.3488

@@ -1,0 +1,21 @@
+Tâche,Jeu de labels,Modèle,Accuracy,F1 macro
+T2,Strict — 375,Naive Bayes,0.7733,0.7520
+T2,Strict — 375,Arbre de décision,0.6800,0.6141
+T2,Strict — 375,Random Forest,0.7600,0.6711
+T2,Strict — 375,SVM,0.7333,0.6693
+T2,Strict — 375,KNN,0.7200,0.7029
+T2,Élargi — 415,Naive Bayes,0.7952,0.7594
+T2,Élargi — 415,Arbre de décision,0.7590,0.7255
+T2,Élargi — 415,Random Forest,0.7590,0.7069
+T2,Élargi — 415,SVM,0.7590,0.6813
+T2,Élargi — 415,KNN,0.6627,0.6227
+T3,Strict — 375,Naive Bayes,0.6133,0.5281
+T3,Strict — 375,Arbre de décision,0.6533,0.4973
+T3,Strict — 375,Random Forest,0.6133,0.3712
+T3,Strict — 375,SVM,0.7867,0.6230
+T3,Strict — 375,KNN,0.4000,0.3488
+T3,Élargi — 415,Naive Bayes,0.6747,0.5779
+T3,Élargi — 415,Arbre de décision,0.6627,0.4758
+T3,Élargi — 415,Random Forest,0.6988,0.4347
+T3,Élargi — 415,SVM,0.7229,0.5007
+T3,Élargi — 415,KNN,0.4578,0.4205
